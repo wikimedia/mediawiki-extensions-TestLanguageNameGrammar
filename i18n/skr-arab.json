@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"testlanguagenamegrammar": "زبان ناواں نال گرامر شکلاں آزماؤ",
+	"testlanguagenamegrammar-desc": "زبان ناواں نال گرامر شکلاں آزماوݨ کیتے [[Special:TestLanguageNameGrammar|خاص صفحہ]] شامل کریندے",
+	"testlanguagenamegrammar-language": "زبان",
+	"testlanguagenamegrammar-grammarform": "گرامر شکل",
+	"testlanguagenamegrammar-submit": "جمع کرو"
+}
